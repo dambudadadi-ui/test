@@ -1,0 +1,129 @@
+.ColorName-container {
+  background-color: white;
+  width: 24rem;
+  margin-left: 5rem;
+
+  margin-bottom: 0px;
+  height: 30rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-inline-end: 25px;
+  margin-inline-end: -15px;
+  scrollbar-color: red;
+}
+.ColorName-container::-webkit-scrollbar {
+  width: 0.6rem;
+}
+.ColorName-container::-webkit-scrollbar-track {
+  background-color: none;
+}
+.ColorName-container::-webkit-scrollbar-thumb {
+  background-color: hsl(100, 20%, 10%);
+  border-radius: 10rem;
+}
+.find-title {
+  font-size: 20px;
+  font-weight: 600;
+  position: static;
+  margin: 0;
+  padding-left: 1em;
+  padding-top: 1rem;
+}
+
+.filter-containers {
+  padding-left: 20px;
+  max-width: 380px;
+  height: 50px;
+  width: 100%;
+  padding: 0;
+  border: none;
+}
+
+.filter-headers {
+  margin-bottom: 25px;
+}
+
+.filter-header h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.car-lists {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.car-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: rgb(250, 250, 250) 1px solid;
+}
+
+.car-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.car-info input[type="checkbox"] {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #bdbdbd;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+.car-info input[type="checkbox"]:checked {
+  background-color: #000;
+  border-color: #000;
+}
+
+.car-info input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: #fff;
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.car-info label {
+  font-size: 1rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.count-and-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.count {
+  color: #777;
+  font-size: 0.9rem;
+  min-width: 30px;
+  text-align: right;
+}
+
+.icon {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #999;
+}
+
+.icon.arrow-up {
+  transform: rotate(180deg);
+  color: #333;
+}

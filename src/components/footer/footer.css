@@ -1,0 +1,62 @@
+.footer-container {
+  background-color: #181a20;
+  height: 20rem;
+  position: relative;
+  justify-content: space-between;
+}
+.section-1 {
+  display: flex;
+  justify-content: space-evenly;
+}
+.dad {
+  color: #bebdbd;
+  font-size: 15px;
+  font-weight: 00;
+  margin-top: 5rem;
+}
+.special-dad {
+  color: #bebdbd;
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 5rem;
+  margin-left: 11rem;
+}
+.children {
+  color: white;
+  display: block;
+  font-size: 17px;
+  font-size: 600;
+}
+.br {
+  color: white;
+  display: block;
+  font-size: 17px;
+  margin-left: 9rem;
+}
+.footer-container::after {
+  content: "";
+  background-color: rgb(41, 41, 41);
+  height: 1px;
+  width: 1450px;
+  position: absolute;
+  left: 13%;
+  top: 70%;
+}
+.love {
+  color: #bebdbd;
+  display: inline-block;
+}
+.section-2 {
+  margin-top: 6rem;
+  margin-left: 18.1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.svg {
+  display: flex;
+  gap: 30px;
+  width: 230px;
+  position: absolute;
+  right: 430px;
+}

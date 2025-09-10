@@ -1,0 +1,153 @@
+.cars-filter-container {
+  background-color: white;
+  width: 24rem;
+  margin-left: 5rem;
+  margin-top: 0rem;
+  margin-bottom: 0px;
+  padding-bottom: 90rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  max-height: 400px;
+
+  padding-inline-end: 25px;
+  margin-inline-end: -15px;
+}
+
+.CarName-container {
+  background-color: white;
+  width: 24rem;
+  margin-left: 5rem;
+  margin-top: 6rem;
+  margin-bottom: 0px;
+  padding-bottom: 0;
+  height: 30rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-inline-end: 25px;
+  margin-inline-end: -15px;
+  scrollbar-color: red;
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+}
+.CarName-container::-webkit-scrollbar {
+  width: 0.6rem;
+}
+.CarName-container::-webkit-scrollbar-track {
+  background-color: none;
+}
+.CarName-container::-webkit-scrollbar-thumb {
+  background-color: hsl(100, 20%, 10%);
+  border-radius: 10rem;
+}
+.find-titles {
+  font-size: 20px;
+  font-weight: 600;
+  position: static;
+  margin: 0;
+}
+
+.filter-containers {
+  padding: 30px 20px;
+  max-width: 380px;
+  width: 100%;
+}
+
+.filter-headers {
+  margin-bottom: 25px;
+}
+
+.filter-headers h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.car-lists {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.car-items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.car-items:last-child {
+  border-bottom: none;
+}
+
+.car-infos {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.car-infos input[type="checkbox"] {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #bdbdbd;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+.car-infos input[type="checkbox"]:checked {
+  background-color: #000;
+  border-color: #000;
+}
+
+.car-infos input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: #fff;
+  font-size: 16px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.car-infos label {
+  font-size: 1rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.count-and-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.counts {
+  color: #777;
+  font-size: 0.9rem;
+  min-width: 30px;
+  text-align: right;
+}
+
+.icons {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #999;
+}
+
+.icons.arrow-ups {
+  transform: rotate(180deg);
+  color: #333;
+}
+.sell-type {
+  padding-left: 1rem;
+  margin-bottom: 0;
+  padding-top: 20px;
+  margin-top: 0;
+}
+.no-space {
+  margin: 0;
+  padding: 0;
+}

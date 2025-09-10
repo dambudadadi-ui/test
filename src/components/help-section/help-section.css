@@ -1,0 +1,55 @@
+.help-section {
+  background-color: #f5f5f5;
+  height: 25rem;
+  position: relative;
+}
+.help-title {
+  margin-top: 0;
+  font-size: 36px;
+}
+.buttons-section {
+  position: absolute;
+  right: 8rem;
+  top: 10rem;
+}
+.contact-btn {
+  padding: 18px 45px;
+  background: none;
+  border: 1px solid rgb(27, 27, 27);
+  border-radius: 100px;
+  font-size: 23px;
+  font-weight: 540;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-btn:hover {
+  background-color: #e24515;
+  color: white;
+  border: none;
+}
+.phone-num-btn:hover {
+  background-color: #e24515;
+  color: white;
+  border: none;
+}
+.phone-num-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 22px 60px;
+  border-radius: 100px;
+  font-size: 20px;
+  margin-left: 2rem;
+  font-weight: 540;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.help-title-section {
+  position: absolute;
+  left: 9rem;
+  top: 10rem;
+}
+.svg {
+  width: 100px;
+  display: flex;
+}
