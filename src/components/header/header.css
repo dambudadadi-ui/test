@@ -1,3 +1,4 @@
+
 .logo {
   max-width: 92px;
   margin-left: 5.6rem;
@@ -92,4 +93,23 @@
   font-weight: 700;
   position: absolute;
   right: -1rem;
+}
+
+.active{
+  color: hsl(0, 72%, 42%);
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 30px;
+}
+a{
+  color: black;
+  text-decoration: none;
+  margin-right: 30px;
+    font-weight: 600;
+}
+.nav-container{
+font-weight: 600;
+display: flex;
+align-items: center;
+gap: 20px;
 }

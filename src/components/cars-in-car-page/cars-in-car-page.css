@@ -1,0 +1,21 @@
+    body {
+      margin: 0;
+      margin-right: 0;
+      font-family: "Arial Narrow", Arial, sans-serif;
+      scrollbar-width: none;
+    
+    }
+    .cards-containers {
+      margin-bottom: 0px;
+      padding: 30px;
+      padding-left: 10rem;
+        background:none;
+        height: 300px;
+    }
+    .card-rows {
+        width: 470px;
+  display:grid;
+grid-template-columns: 1fr 1fr 1fr;
+transform: translate(350px, -3660px);
+height: 800px;
+    }

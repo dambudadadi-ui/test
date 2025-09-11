@@ -1,5 +1,6 @@
 .card {
-  width: 400px;
+
+  
   background: #ffffff;
   border-radius: 30px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
@@ -7,10 +8,15 @@
   flex-shrink: 0;
   scrollbar-width: 1px;
   margin-top: 10px;
-  margin-right: 3rem;
+  margin-left: -1rem;
+ max-height: 540px;
+ margin-right: 2rem;
   /* margin-left: -3rem; */
   margin-bottom: 100px;
   /* transform: translateX(-30%); */
+  display: grid;
+  grid-template-rows:1fr 1fr 1fr 1fr;
+  max-width: 345px;
 }
 .card img {
   width: 100%;

@@ -37,7 +37,7 @@
   content: "";
   background-color: rgb(41, 41, 41);
   height: 1px;
-  width: 1450px;
+  width: 70em;
   position: absolute;
   left: 13%;
   top: 70%;
@@ -58,5 +58,14 @@
   gap: 30px;
   width: 230px;
   position: absolute;
-  right: 430px;
+  right: 240px;
+}
+@media (max-width:999px){
+  .footer-container{
+    display: none;
+  }
+}
+.footer-mini-size{
+  background: transparent;
+  backdrop-filter: blur(30px);
 }

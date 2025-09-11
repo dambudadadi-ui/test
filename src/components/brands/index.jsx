@@ -1,5 +1,5 @@
 import "./brands.css";
-import imageClone, { brandName } from "../array";
+import imageClone,{ brandName } from "../array/array-help.js";
 
 function Brandsbox({ src, name }) {
   return (

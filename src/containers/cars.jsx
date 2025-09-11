@@ -6,6 +6,14 @@ import CarsFilter from "../components/car-filter";
 import ColorNames from "../components/color-section";
 import CityNames from "../components/city-section";
 import LastPart from "../components/last-section";
+import Footer from "../components/footer";
+import CardsContainer from  "../components/cars-in-car-page/index.jsx";
+
+
+
+
+
+
 
 function App() {
   return (
@@ -16,7 +24,11 @@ function App() {
       <CarsFilter />
       <ColorNames />
       <CityNames />
-      <LastPart />
+      <LastPart  />
+  
+      <CardsContainer />
+           <Footer />
+   
     </div>
   );
 }
